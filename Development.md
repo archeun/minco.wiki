@@ -14,6 +14,9 @@ This section explains the UI standards of the Minco mobile app
 * Black variant: #262626
 * White variant: #f6f6f6
 
+#### Notes
+* 50% opacity is used to depict disabled/inactive/unselected status (for eg: inactive tab color)
+
 ### Text
 
 #### Top Bar Heading
@@ -61,3 +64,18 @@ This section explains the UI standards of the Minco mobile app
 * Font Weight: Normal
 * Font Variant: Sentence case
 * Color: Primary
+
+**Notes**
+* 5% letter spacing is used in headings/titles
+
+### Icons
+* Default size is 18
+* If displayed beside the text, 
+    * Should have the same size as the text
+    * Space between text and icon
+      * Text size 20: 8
+      * Text size below 20: 6
+
+### Buttons
+
+### Spacing
