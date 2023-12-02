@@ -34,38 +34,20 @@ This section explains the UI standards of the Minco mobile app
 * Font Variant: Sentence case
 * Color: Primary
 
+#### Link/Clickable Label
+* Font Size: 16
+* Font Weight: Normal
+* Font Variant: Sentence case
+* Color: Primary
+
 #### List Item Count Label
 * Font Size: 16
 * Font Weight: Normal
 * Font Variant: Sentence case
 * Color: Primary
 
-#### Title 1
-* Font Size: 20
-* Font Weight: Bold
-* Font Variant:
-  * System Label - Uppercase
-  * User Data - Exact Casing
-* Color: Primary/White
-* Example: Top Title Bar
-
-#### Title 2
-* Font Size: 18
-* Font Weight: Bold
-* Font Variant: Any
-* Example: Card title, Tab title, List Title
-
-#### Title 3
-* Font Size: 16
-* Font Weight: Bold
-* Font Variant: Any
-* Example: List item count label, Form Label
-
-* Main Container
-* Top Header
-* Content Container
-  * Tabs List
-    * Tab
-  * Main Summary Panel (Top)
-  * Card List
-    * Card
+#### Normal Text
+* Font Size: 14
+* Font Weight: Normal
+* Font Variant: Sentence case
+* Color: Primary
